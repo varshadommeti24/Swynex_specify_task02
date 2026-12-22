@@ -1,0 +1,70 @@
+README.md
+
+
+## Task 02: Write Verilog
+
+### Project Title
+Digital Controller – Verilog Implementation and Verification
+
+## 1. Objective
+To design and implement a small synthesizable digital controller using Verilog HDL and verify its functionality through simulation.
+
+## 2. Project Description
+This project implements a combinational digital controller using four input signals: reset, enable, input_a and input_b.
+
+The output becomes HIGH only when reset is LOW and all other input signals are HIGH.
+
+## 3. Boolean Expression
+
+Y = (~reset) & enable & input_a & input_b
+
+## 4. Input and Output Signals
+
+Inputs:
+- reset
+- enable
+- input_a
+- input_b
+
+Output:
+- output_y
+
+## 5. Design Implementation
+The design is implemented using Verilog HDL.
+The module uses a combinational logic expression to generate the output.
+
+## 6. Tools Used
+- Verilog HDL
+- EDA Playground
+- Icarus Verilog
+- GitHub
+
+## 7. Project Files
+- src/digital_controller.v
+- testbench/digital_controller_tb.v
+- data/practice-data.csv
+- data/data-dictionary.csv
+- data/validation-template.csv
+
+## 8. Verification
+The design will be verified using three test scenarios:
+1. Normal operation.
+2. Unknown input condition.
+3. Unknown reset condition.
+
+Expected and observed outputs will be recorded after simulation.
+
+## 9. Assumptions
+- Reset is active HIGH.
+- All input signals are single-bit signals.
+- Normal operating inputs are binary values (0 or 1).
+- X and Z represent simulation-only unknown and high-impedance conditions.
+
+## 10. Limitations
+This is a fictional practice project developed for learning purposes.
+The design is a small combinational logic module and is not connected to physical hardware.
+
+## 11. Conclusion
+This project demonstrates the implementation of a digital controller using Verilog HDL, along with testbench development and simulation-based verification.
+
+
