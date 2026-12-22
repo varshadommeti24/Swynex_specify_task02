@@ -1,0 +1,6 @@
+
+ test_id,description,reset,enable,input_a,input_b,expected_output,observed_output,status,evidence
+T01,Normal operation,0,1,1,1,1,Pending,Not Run,Pending
+T02,Unknown input,0,1,1,X,X,Pending,Not Run,Pending
+T03,Unknown reset,X,1,1,1,X,Pending,Not Run,Pending
+
